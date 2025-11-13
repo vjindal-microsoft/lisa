@@ -1,0 +1,11 @@
+name: azure bpf tests
+include:
+  - path: ./azure.yml
+
+variable:
+  - name: marketplace_image
+    value: "microsoftcblmariner azure-linux-3 azure-linux-3 latest"
+
+testcase:
+  - criteria:
+      area: bpf
